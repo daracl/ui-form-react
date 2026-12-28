@@ -1,6 +1,6 @@
 {
   "name": "@daracl/form-react",
-  "version": "0.1.0",
+  "version": "0.1.3",
   "type": "module",
   "sideEffects": false,
   "description": "React integration for @daracl/form",
@@ -12,6 +12,10 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/daracl/ui-form-react.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
   },
   "license": "MIT",
   "keywords": [
